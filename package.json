@@ -1,0 +1,26 @@
+{
+  "name": "broadcast-review",
+  "version": "0.1.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev",
+    "build": "next build",
+    "start": "next start",
+    "lint": "next lint",
+    "extract-pdf": "node scripts/extract-pdf.mjs"
+  },
+  "dependencies": {
+    "eslint-config-next": "^15.5.19",
+    "next": "^15.5.19",
+    "openai": "^4.96.0",
+    "react": "19.1.0",
+    "react-dom": "19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "^20.17.30",
+    "@types/react": "^19.1.2",
+    "@types/react-dom": "^19.1.2",
+    "pdf-parse": "^1.1.1",
+    "typescript": "^5.8.3"
+  }
+}
